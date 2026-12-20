@@ -18,8 +18,7 @@
 
 **Arquivo ransomware.py**
 
-`
-from cryptography.fernet import Fernet
+`from cryptography.fernet import Fernet
 import os
 
 # Gerar chave de criptografia e salvar
