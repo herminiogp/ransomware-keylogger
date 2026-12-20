@@ -1,0 +1,4 @@
+1. Ficar em execução em segundo plano
+2- Toda vezx que o usuario digitar uma tecla, o programa vai capturar a tecla
+3- O que for digitato, será gravado em um arquivo .txt
+4- O arquivo vai mostrar tudo o que foi digitado, de forma sequencial
